@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-duckdb-maintenance
-description: Maintain SigmaOS-rdbms-duckdb (system): SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests
+description: "Maintain SigmaOS-rdbms-duckdb (system): SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests"
 ---
 
 # SigmaOS-rdbms-duckdb Maintenance & Parity Skill
