@@ -4,7 +4,7 @@ SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with A
 
 ## Overview
 
-`SigmaOS-rdbms-duckdb` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rdbms-duckdb` — SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
