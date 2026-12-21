@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rdbms-duckdb
 - **Description:** SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests
-- **Implementation:** Rust crate — 1 source file(s), ~293 LOC
+- **Implementation:** Rust — 2 source file(s), ~308 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
