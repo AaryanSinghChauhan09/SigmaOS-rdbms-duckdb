@@ -4,7 +4,7 @@ SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with A
 
 ## Component contract
 
-- **Provides:** embedded-olap, analytical-query
+- **Provides:** `embedded-olap`, `analytical-query`
 - **Maturity:** Implemented
 - **Language:** rust
 
