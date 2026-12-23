@@ -4,6 +4,7 @@ tier = 3
 stability = "beta"
 language = "rust"
 description = "SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/duckdb/duckdb"]
 
 [contract]
